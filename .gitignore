@@ -1,0 +1,9 @@
+# Course dataset (download separately)
+data/vehicles.csv
+
+# Notebook/runtime artifacts
+.ipynb_checkpoints/
+__pycache__/
+*.py[cod]
+outputs/
+images/generated/
